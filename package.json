@@ -1,0 +1,14 @@
+{
+  "name": "craftcore-hosting",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CraftCore Hosting static website",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve .",
+    "build": "echo Static HTML/CSS/JS site - no build step required"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
